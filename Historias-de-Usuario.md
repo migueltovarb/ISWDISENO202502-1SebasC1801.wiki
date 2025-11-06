@@ -6,7 +6,7 @@ A continuación, se presentan las historias de usuario que describen las princip
 
 | ID | Historia de Usuario | Criterios de Aceptación | Prioridad | Estado |
 |----|----------------------|--------------------------|------------|---------|
-| **HU-01** | Como administrador, quiero registrar nuevas mascotas con su información básica (nombre, especie, edad, dueño y motivo de la cita), para mantener actualizados los datos en el sistema. | - El formulario debe validar los campos obligatorios.<br>- Se debe mostrar un mensaje de confirmación al registrar.<br>- Los datos deben almacenarse correctamente en el sistema. | Alta | En desarrollo |
+| **HU-01** | Como veterinario, quiero registrar nuevas mascotas con su información básica (nombre, especie, edad, dueño y motivo de la cita), para mantener actualizados los datos en el sistema. | - El formulario debe validar los campos obligatorios.<br>- Se debe mostrar un mensaje de confirmación al registrar.<br>- Los datos deben almacenarse correctamente en el sistema. | Alta | En desarrollo |
 
 ---
 
@@ -36,7 +36,7 @@ A continuación, se presentan las historias de usuario que describen las princip
 
 | ID | Historia de Usuario | Criterios de Aceptación | Prioridad | Estado |
 |----|----------------------|--------------------------|------------|---------|
-| **HU-06** | Como administrador, quiero ver un listado de todas las citas agendadas para gestionar la atención veterinaria. | - Deben visualizarse las citas con sus datos completos.<br>- Debe poder filtrarse por fecha o veterinario.<br>- El listado debe actualizarse automáticamente. | Media | En desarrollo |
+| **HU-06** | Como veterinario, quiero ver un listado de todas las citas agendadas para gestionar la atención veterinaria. | - Deben visualizarse las citas con sus datos completos.<br>- Debe poder filtrarse por fecha o veterinario.<br>- El listado debe actualizarse automáticamente. | Media | En desarrollo |
 
 ---
 
@@ -54,7 +54,7 @@ A continuación, se presentan las historias de usuario que describen las princip
 
 | ID | Historia de Usuario | Criterios de Aceptación | Prioridad | Estado |
 |----|----------------------|--------------------------|------------|---------|
-| **HU-09** | Como administrador, quiero poder eliminar o editar citas en caso de errores o cambios en el horario. | - Debe pedirse confirmación antes de eliminar.<br>- Los cambios deben guardarse correctamente.<br>- Se debe notificar al usuario sobre la modificación. | Alta | En desarrollo |
+| **HU-09** | Como veterinario, quiero poder eliminar o editar citas en caso de errores o cambios en el horario. | - Debe pedirse confirmación antes de eliminar.<br>- Los cambios deben guardarse correctamente.<br>- Se debe notificar al usuario sobre la modificación. | Alta | En desarrollo |
 
 ---
 
@@ -78,7 +78,7 @@ A continuación, se presentan las historias de usuario que describen las princip
 
 | ID | Historia de Usuario | Criterios de Aceptación | Prioridad | Estado |
 |----|----------------------|--------------------------|------------|---------|
-| **HU-13** | Como administrador, quiero gestionar los usuarios del sistema (crear, editar, eliminar), para mantener el control del acceso. | - Se debe validar que el administrador tenga permisos.<br>- Los cambios deben guardarse correctamente.<br>- El sistema debe mostrar confirmación en cada acción. | Alta | En desarrollo |
+| **HU-13** | Como veterinario, quiero gestionar los usuarios del sistema (crear, editar, eliminar), para mantener el control del acceso. | - Se debe validar que el administrador tenga permisos.<br>- Los cambios deben guardarse correctamente.<br>- El sistema debe mostrar confirmación en cada acción. | Alta | En desarrollo |
 
 ---
 
