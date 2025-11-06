@@ -3,7 +3,7 @@
 | Requerimiento Nro. | **RQ-001** |
 |--------------------|------------|
 | **Nombre** | Registro de usuarios |
-| **Detalle** | El sistema permitirá registrar nuevos usuarios con datos personales, correo y rol asignado (administrador, veterinario o usuario común). |
+| **Detalle** | El sistema permitirá registrar nuevos usuarios con datos personales, correo y rol asignado (veterinario o usuario común). |
 | **Funcional** | X | **No funcional** | |
 
 ---
@@ -27,7 +27,7 @@
 | Requerimiento Nro. | **RQ-004** |
 |--------------------|------------|
 | **Nombre** | Agendar cita médica |
-| **Detalle** | El sistema permitirá a los usuarios agendar citas para sus mascotas seleccionando la fecha y hora disponibles. La asignación de tipo y prioridad de la cita será responsabilidad del veterinario o administrador. |
+| **Detalle** | El sistema permitirá a los usuarios agendar citas para sus mascotas seleccionando la fecha y hora disponibles. La asignación de tipo y prioridad de la cita será responsabilidad del veterinario. |
 | **Funcional** | X | **No funcional** | |
 
 ---
@@ -43,7 +43,7 @@
 | Requerimiento Nro. | **RQ-006** |
 |--------------------|------------|
 | **Nombre** | Visualización del historial de mascotas |
-| **Detalle** | El sistema permitirá a los veterinarios y administradores acceder al registro completo de todas las mascotas registradas en el sistema. |
+| **Detalle** | El sistema permitirá a los veterinarios acceder al registro completo de todas las mascotas registradas en el sistema. |
 | **Funcional** | X | **No funcional** | |
 
 ---
@@ -51,7 +51,7 @@
 | Requerimiento Nro. | **RQ-007** |
 |--------------------|------------|
 | **Nombre** | Gestión de prioridades y tipos de cita |
-| **Detalle** | El sistema permitirá al veterinario o administrador asignar o modificar la prioridad y tipo de las citas médicas según el caso. |
+| **Detalle** | El sistema permitirá al veterinario asignar o modificar la prioridad y tipo de las citas médicas según el caso. |
 | **Funcional** | X | **No funcional** | |
 
 ---
@@ -59,6 +59,6 @@
 | Requerimiento Nro. | **RQ-008** |
 |--------------------|------------|
 | **Nombre** | Administración de usuarios y mascotas |
-| **Detalle** | El sistema permitirá al administrador gestionar los registros de usuarios y mascotas (crear, actualizar o eliminar) según las políticas del sistema. |
+| **Detalle** | El sistema permitirá al veterinario gestionar los registros de mascotas (crear, actualizar o eliminar) según las políticas del sistema. |
 | **Funcional** | X | **No funcional** | |
 
