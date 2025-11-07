@@ -4,4 +4,5 @@ El siguiente diagrama representa la estructura principal del sistema veterinario
 
 ## 🖼️ Diagrama de Clases
 
-![Diagrama de clases proyecto final Veterinaria](https://github.com/user-attachments/assets/fc3d856a-e07c-4446-a0df-6a18b6030281)
+![Diagrama de clases proyecto final Veterinaria](https://github.com/user-attachments/assets/a5ed4db0-9060-474c-8b75-905beed572cc)
+
