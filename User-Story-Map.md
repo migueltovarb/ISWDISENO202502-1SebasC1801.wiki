@@ -2,5 +2,4 @@
 
 A continuación, se muestra el mapa de historias de usuario que describe las principales funcionalidades del sistema, organizadas por módulo funcional.
 
-<img width="900" height="555" alt="User Story Map" src="https://github.com/user-attachments/assets/cdeaab64-beaf-4e68-860b-79e5c3d3c582" />
-
+<img width="626" height="911" alt="User Story Map drawio (1)" src="https://github.com/user-attachments/assets/84beb87a-a2b6-4d14-bacc-49201e5ddc61" />
