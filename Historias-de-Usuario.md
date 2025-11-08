@@ -1,93 +1,19 @@
 # 🐾 Historias de Usuario – Sistema de Gestión Veterinaria
 
-A continuación, se presentan las historias de usuario que describen las principales funcionalidades del sistema veterinario, junto con sus criterios de aceptación, prioridad y estado actual de desarrollo.
+A continuación, se presentan las historias de usuario que describen las principales funcionalidades del sistema veterinario, junto con sus criterios de aceptación, prioridad, estado actual y mockups correspondientes.
 
 ---
 
-| ID | Historia de Usuario | Criterios de Aceptación | Prioridad | Estado |
-|----|----------------------|--------------------------|------------|---------|
-| **HU-01** | Como veterinario, quiero registrar nuevas mascotas con su información básica (nombre, especie, edad, dueño y motivo de la cita), para mantener actualizados los datos en el sistema. | - El formulario debe validar los campos obligatorios.<br>- Se debe mostrar un mensaje de confirmación al registrar.<br>- Los datos deben almacenarse correctamente en el sistema. | Alta | En desarrollo |
+| ID | Historia de Usuario | Criterios de Aceptación | Mockup | Prioridad | Estado |
+|----|----------------------|--------------------------|---------|------------|---------|
+| **HU-01** | Como veterinario, quiero registrar nuevas mascotas con su información básica (nombre, especie, edad, dueño y motivo de la cita), para mantener actualizados los datos en el sistema. | - Validar campos obligatorios.<br>- Mostrar mensaje de confirmación.<br>- Guardar datos correctamente. | **Mockup HU-01 – Registro de Mascota**<br><img width="500" alt="Registro de Mascota" src="https://github.com/user-attachments/assets/d08f8c1a-b185-4cc4-9b5a-4c28aae4ab95" /> | Alta | En desarrollo |
+| **HU-02** | Como usuario, quiero registrar mi cuenta en el sistema con mis datos personales, para acceder a las funciones disponibles de la veterinaria. | - Validar campos obligatorios.<br>- Verificar correo no registrado.<br>- Confirmar registro exitoso. | **Mockup HU-02 – Registro de Usuario**<br><img width="300" alt="Registro de Usuario" src="https://github.com/user-attachments/assets/d7e1e0df-f7bb-4080-b1c6-398d96ed7531" /> | Alta | En desarrollo |
+| **HU-03** | Como usuario registrado, quiero iniciar sesión con mi correo y contraseña, para acceder a las opciones personalizadas del sistema. | - Mostrar error si las credenciales son incorrectas.<br>- Redirigir al panel principal.<br>- Mantener sesión activa. | **Mockup HU-03 – Inicio de Sesión**<br><img width="500" alt="Inicio de Sesión" src="https://github.com/user-attachments/assets/88cbc94c-5a99-478e-bb0a-85ec7d977f7d" /> | Alta | En desarrollo |
+| **HU-04** | Como usuario, quiero registrar a mi mascota en mi perfil para que el veterinario tenga su información disponible durante las citas. | - Solicitar datos básicos.<br>- Confirmar registro exitoso.<br>- Mostrar mascotas registradas. | **Mockup HU-04 – Mascotas del Usuario**<br><img width="500" alt="Mascotas del Usuario" src="https://github.com/user-attachments/assets/acc1a9b9-1f8b-4305-8cd9-fb3f4baaeb41" /> | Alta | En desarrollo |
+| **HU-05** | Como usuario, quiero agendar una cita médica para mi mascota seleccionando fecha, hora y motivo, para recibir atención veterinaria. | - Mostrar fechas y horas disponibles.<br>- Confirmar agendamiento.<br>- Guardar datos de la cita. | **Mockup HU-05 – Agendar Cita**<br><img width="300" alt="Agendar Cita" src="https://github.com/user-attachments/assets/ff50956d-a5ec-4dc8-99c5-eb1ea4a8c5c2" /> | Alta | En desarrollo |
+| **HU-06** | Como veterinario, quiero ver un listado de todas las citas agendadas para gestionar la atención veterinaria. | - Mostrar citas con datos completos.<br>- Filtrar por fecha o veterinario.<br>- Actualizar automáticamente. | **Mockup HU-06 – Listado de Citas**<br><img width="500" alt="Listado de Citas" src="https://github.com/user-attachments/assets/44e978e8-4e35-46ba-b658-dfc13d12b15a" /> | Media | En desarrollo |
+| **HU-07** | Como veterinario, quiero consultar la información médica y general de cada mascota antes de la cita, para brindar una mejor atención. | - Mostrar información básica e historial médico.<br>- Datos precisos y actualizados.<br>- Acceso restringido al veterinario. | **Mockup HU-07 – Ficha Médica**<br><img width="500" alt="Ficha Médica" src="https://github.com/user-attachments/assets/2011718c-c74c-47a6-86b7-0486128ad1ae" /> | Alta | En desarrollo |
+| **HU-08** | Como veterinario, quiero poder eliminar o editar citas en caso de errores o cambios en el horario. | - Confirmar antes de eliminar.<br>- Guardar cambios correctamente.<br>- Notificar al usuario. | **Mockup HU-08 – Editar o Eliminar Cita**<br><img width="300" alt="Editar o Eliminar Cita" src="https://github.com/user-attachments/assets/17ab0e9a-4efb-4a39-babd-385f44cd8123" /> | Alta | En desarrollo |
+| **HU-09** | Como usuario, quiero poder cancelar una cita previamente agendada, en caso de no poder asistir. | - Confirmar antes de cancelar.<br>- Actualizar estado de la cita.<br>- Notificar al administrador. | **Mockup HU-09 – Cancelar Cita**<br><img width="500" alt="Cancelar Cita" src="https://github.com/user-attachments/assets/726489e3-2fa0-49eb-9473-300b081e8feb" /> | Media | En desarrollo |
+| **HU-10** | Como veterinario, quiero poder actualizar los datos personales de las mascotas (nombre, correo, teléfono), para mantener su información al día. | - Validar campos no vacíos.<br>- Mostrar confirmación.<br>- Reflejar cambios inmediatamente. | **Mockup HU-10 – Editar Perfil**<br><img width="350" alt="Editar Perfil" src="https://github.com/user-attachments/assets/5c4f056d-0e77-46b1-8037-0c549bade37f" /> | Media | En desarrollo |
 
----
-
-| ID | Historia de Usuario | Criterios de Aceptación | Prioridad | Estado |
-|----|----------------------|--------------------------|------------|---------|
-| **HU-02** | Como usuario, quiero poder registrar mi cuenta en el sistema con mis datos personales, para acceder a las funciones disponibles de la veterinaria. | - Se deben validar los campos obligatorios.<br>- El sistema debe verificar que el correo no esté registrado previamente.<br>- Debe mostrarse un mensaje de confirmación al completar el registro. | Alta | En desarrollo |
-
----
-
-| ID | Historia de Usuario | Criterios de Aceptación | Prioridad | Estado |
-|----|----------------------|--------------------------|------------|---------|
-| **HU-03** | Como usuario registrado, quiero iniciar sesión con mi correo y contraseña, para acceder a las opciones personalizadas del sistema. | - Debe mostrarse un mensaje de error si las credenciales son incorrectas.<br>- El inicio de sesión debe redirigir a la página principal del usuario.<br>- Las sesiones deben mantenerse activas mientras el usuario no cierre la aplicación. | Alta | En desarrollo |
-
----
-
-| ID | Historia de Usuario | Criterios de Aceptación | Prioridad | Estado |
-|----|----------------------|--------------------------|------------|---------|
-| **HU-04** | Como usuario, quiero registrar a mi mascota en mi perfil para que el veterinario tenga su información disponible durante las citas. | - Se deben solicitar los datos básicos de la mascota.<br>- Se debe mostrar confirmación de registro exitoso.<br>- El usuario debe poder ver sus mascotas registradas. | Alta | En desarrollo |
-
----
-
-| ID | Historia de Usuario | Criterios de Aceptación | Prioridad | Estado |
-|----|----------------------|--------------------------|------------|---------|
-| **HU-05** | Como usuario, quiero poder agendar una cita médica para mi mascota seleccionando fecha, hora y motivo, para recibir atención veterinaria. | - Solo deben mostrarse las fechas y horas disponibles.<br>- Debe mostrarse confirmación al agendar.<br>- Los datos de la cita deben guardarse correctamente. | Alta | En desarrollo |
-
----
-
-| ID | Historia de Usuario | Criterios de Aceptación | Prioridad | Estado |
-|----|----------------------|--------------------------|------------|---------|
-| **HU-06** | Como veterinario, quiero ver un listado de todas las citas agendadas para gestionar la atención veterinaria. | - Deben visualizarse las citas con sus datos completos.<br>- Debe poder filtrarse por fecha o veterinario.<br>- El listado debe actualizarse automáticamente. | Media | En desarrollo |
-
----
-
-| ID | Historia de Usuario | Criterios de Aceptación | Prioridad | Estado |
-|----|----------------------|--------------------------|------------|---------|
-| **HU-07** | Como veterinario, quiero consultar la información médica y general de cada mascota antes de la cita, para brindar una mejor atención. | - Debe mostrarse la información básica y el historial médico de la mascota.<br>- Los datos deben ser precisos y estar actualizados.<br>- Solo el veterinario autorizado debe tener acceso a esta información. | Alta | En desarrollo |
-
----
-
-| ID | Historia de Usuario | Criterios de Aceptación | Prioridad | Estado |
-|----|----------------------|--------------------------|------------|---------|
-| **HU-08** | Como usuario, quiero recibir una notificación o recordatorio de mi cita veterinaria, para no olvidarla. | - El sistema debe enviar recordatorios al correo registrado.<br>- Debe incluir la fecha, hora y motivo de la cita.<br>- El mensaje debe ser claro y confirmable. | Media | En desarrollo |
-
----
-
-| ID | Historia de Usuario | Criterios de Aceptación | Prioridad | Estado |
-|----|----------------------|--------------------------|------------|---------|
-| **HU-09** | Como veterinario, quiero poder eliminar o editar citas en caso de errores o cambios en el horario. | - Debe pedirse confirmación antes de eliminar.<br>- Los cambios deben guardarse correctamente.<br>- Se debe notificar al usuario sobre la modificación. | Alta | En desarrollo |
-
----
-
-| ID | Historia de Usuario | Criterios de Aceptación | Prioridad | Estado |
-|----|----------------------|--------------------------|------------|---------|
-| **HU-10** | Como usuario, quiero poder cancelar una cita previamente agendada, en caso de no poder asistir. | - Debe pedirse confirmación antes de cancelar.<br>- El sistema debe actualizar el estado de la cita.<br>- Debe notificarse al administrador. | Media | En desarrollo |
-
----
-
-| ID | Historia de Usuario | Criterios de Aceptación | Prioridad | Estado |
-|----|----------------------|--------------------------|------------|---------|
-| **HU-11** | Como veterinario, quiero registrar observaciones médicas después de cada cita, para mantener actualizado el historial clínico. | - El sistema debe permitir añadir notas o diagnósticos.<br>- Los datos deben almacenarse correctamente.<br>- Solo el veterinario puede editar las observaciones. | Alta | En desarrollo |
-
----
-
-| ID | Historia de Usuario | Criterios de Aceptación | Prioridad | Estado |
-|----|----------------------|--------------------------|------------|---------|
-| **HU-12** | Como usuario, quiero ver el historial médico de mi mascota para conocer los tratamientos y diagnósticos previos. | - Debe mostrarse una lista cronológica de las citas.<br>- Solo el dueño de la mascota debe acceder a esta información.<br>- Los datos deben mostrarse de forma clara. | Media | En desarrollo |
-
----
-
-| ID | Historia de Usuario | Criterios de Aceptación | Prioridad | Estado |
-|----|----------------------|--------------------------|------------|---------|
-| **HU-13** | Como veterinario, quiero gestionar los usuarios del sistema (crear, editar, eliminar), para mantener el control del acceso. | - Se debe validar que el administrador tenga permisos.<br>- Los cambios deben guardarse correctamente.<br>- El sistema debe mostrar confirmación en cada acción. | Alta | En desarrollo |
-
----
-
-| ID | Historia de Usuario | Criterios de Aceptación | Prioridad | Estado |
-|----|----------------------|--------------------------|------------|---------|
-| **HU-14** | Como usuario, quiero poder actualizar mis datos personales (nombre, correo, teléfono), para mantener mi información al día. | - Debe validarse que los campos no estén vacíos.<br>- Se debe mostrar mensaje de confirmación.<br>- Los cambios deben reflejarse inmediatamente. | Media | En desarrollo |
-
----
-
-| ID | Historia de Usuario | Criterios de Aceptación | Prioridad | Estado |
-|----|----------------------|--------------------------|------------|---------|
-| **HU-15** | Como visitante, quiero poder navegar por la página de la veterinaria para conocer los servicios, horarios y ubicación, sin necesidad de registrarme. | - Debe haber secciones informativas claras.<br>- El sitio debe ser navegable y responsive.<br>- No debe requerirse inicio de sesión. | Baja | En desarrollo |
